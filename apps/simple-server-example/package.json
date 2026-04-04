@@ -38,7 +38,7 @@
 		"@tldraw/sync": "workspace:*",
 		"@tldraw/sync-core": "workspace:*",
 		"@vitejs/plugin-react-swc": "^3.7.0",
-		"fastify": "^4.28.1",
+		"fastify": "^5.8.3",
 		"itty-router": "^5.0.17",
 		"react": "^18.2.0",
 		"react-dom": "^18.2.0",
