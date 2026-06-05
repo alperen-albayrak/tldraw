@@ -60,7 +60,7 @@
 		"google-auth-library": "^9.13.0",
 		"gray-matter": "^4.0.3",
 		"highlight.js": "^11.10.0",
-		"next": "^14.0.4",
+		"next": "^16.2.7",
 		"next-mdx-remote": "^4.4.1",
 		"next-themes": "^0.3.0",
 		"openai": "^4.11.1",
